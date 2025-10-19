@@ -10,8 +10,6 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import java.text.NumberFormat
-import java.util.Locale
 
 class MainActivity : AppCompatActivity() {
 
@@ -25,11 +23,6 @@ class MainActivity : AppCompatActivity() {
     private lateinit var tvTax: TextView
 
     private lateinit var btnCalculate: Button
-    private lateinit var btnReset: Button
-
-    private val currency: NumberFormat by lazy {
-        NumberFormat.getCurrencyInstance(Locale.CANADA)
-    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

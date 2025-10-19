@@ -9,12 +9,9 @@ class AboutActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_about)
 
-        // Find Back button
         val btnBack = findViewById<Button>(R.id.btn_back)
-
-        // When clicked, finish this activity and go back to MainActivity
         btnBack.setOnClickListener {
-            finish()  // closes AboutActivity, returns to MainActivity (no new instance)
+            finish()
         }
     }
 }
