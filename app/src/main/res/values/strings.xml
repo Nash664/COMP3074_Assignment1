@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Comp3074_Assignment1</string>
+    <string name="calculate_pay">Calculate Pay</string>
+    <string name="total_hrs_worked">Hours Worked</string>
+    <string name="hourly_rate">Hourly Rate</string>
+    <string name="tax_rate">Tax Rate</string>
+    <string name="about">About</string>
+    <string name="pay">Pay: %1$.2f</string>
+    <string name="overtime_pay">Overtime Pay: %1$.2f</string>
+    <string name="total_pay">Total Pay: %1$.2f</string>
+    <string name="tax">Tax: %1$.2f</string>
+    <string name="full_name">Nashiruddin Feroz</string>
+    <string name="student_id">101472057</string>
+    <string name="btn_back">Back</string>
+
+
+
+</resources>
